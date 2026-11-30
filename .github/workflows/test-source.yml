@@ -22,3 +22,5 @@ jobs:
 
       - name: Test Spotify source
         run: python test_source.py
+      - name: Test Apple Music search
+        run: python test_apple.py
